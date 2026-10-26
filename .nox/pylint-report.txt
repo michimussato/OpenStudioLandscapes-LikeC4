@@ -1,3 +1,14 @@
+************* Module OpenStudioLandscapes.LikeC4.definitions
+src/OpenStudioLandscapes/LikeC4/definitions.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+src/OpenStudioLandscapes/LikeC4/definitions.py:12:0: W1203: Use lazy % formatting in logging functions (logging-fstring-interpolation)
+************* Module OpenStudioLandscapes.LikeC4.constants
+src/OpenStudioLandscapes/LikeC4/constants.py:14:5: W0511: TODO: Import directly (no need for conditional) when `python_requires = >= 3.8` (fixme)
+src/OpenStudioLandscapes/LikeC4/constants.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+src/OpenStudioLandscapes/LikeC4/constants.py:38:4: C0103: Constant name "fill" doesn't conform to UPPER_CASE naming style (invalid-name)
+************* Module OpenStudioLandscapes.LikeC4
+src/OpenStudioLandscapes/LikeC4/__init__.py:1:0: C0103: Module name "LikeC4" doesn't conform to snake_case naming style (invalid-name)
+************* Module OpenStudioLandscapes.LikeC4._definitions_with_upstream_specs
+src/OpenStudioLandscapes/LikeC4/_definitions_with_upstream_specs.py:1:0: C0114: Missing module docstring (missing-module-docstring)
 ************* Module OpenStudioLandscapes.LikeC4.assets
 src/OpenStudioLandscapes/LikeC4/assets.py:1:0: C0114: Missing module docstring (missing-module-docstring)
 src/OpenStudioLandscapes/LikeC4/assets.py:113:0: C0116: Missing function or method docstring (missing-function-docstring)
@@ -8,17 +19,10 @@ src/OpenStudioLandscapes/LikeC4/assets.py:231:0: C0112: Empty function docstring
 src/OpenStudioLandscapes/LikeC4/assets.py:231:0: R0914: Too many local variables (19/15) (too-many-locals)
 src/OpenStudioLandscapes/LikeC4/assets.py:362:0: C0116: Missing function or method docstring (missing-function-docstring)
 src/OpenStudioLandscapes/LikeC4/assets.py:47:0: W0611: Unused dist imported from OpenStudioLandscapes.LikeC4.constants (unused-import)
-************* Module OpenStudioLandscapes.LikeC4.definitions
-src/OpenStudioLandscapes/LikeC4/definitions.py:1:0: C0114: Missing module docstring (missing-module-docstring)
-src/OpenStudioLandscapes/LikeC4/definitions.py:12:0: W1203: Use lazy % formatting in logging functions (logging-fstring-interpolation)
-************* Module OpenStudioLandscapes.LikeC4.constants
-src/OpenStudioLandscapes/LikeC4/constants.py:14:5: W0511: TODO: Import directly (no need for conditional) when `python_requires = >= 3.8` (fixme)
-src/OpenStudioLandscapes/LikeC4/constants.py:1:0: C0114: Missing module docstring (missing-module-docstring)
-src/OpenStudioLandscapes/LikeC4/constants.py:38:4: C0103: Constant name "fill" doesn't conform to UPPER_CASE naming style (invalid-name)
-************* Module OpenStudioLandscapes.LikeC4._definitions_with_upstream_specs
-src/OpenStudioLandscapes/LikeC4/_definitions_with_upstream_specs.py:1:0: C0114: Missing module docstring (missing-module-docstring)
-************* Module OpenStudioLandscapes.LikeC4
-src/OpenStudioLandscapes/LikeC4/__init__.py:1:0: C0103: Module name "LikeC4" doesn't conform to snake_case naming style (invalid-name)
+************* Module OpenStudioLandscapes.LikeC4.doc.readme
+src/OpenStudioLandscapes/LikeC4/doc/readme.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+src/OpenStudioLandscapes/LikeC4/doc/readme.py:6:0: C0116: Missing function or method docstring (missing-function-docstring)
+src/OpenStudioLandscapes/LikeC4/doc/readme.py:21:8: C2801: Unnecessarily calls dunder method __str__. Use str built-in function. (unnecessary-dunder-call)
 ************* Module OpenStudioLandscapes.LikeC4.config.models
 src/OpenStudioLandscapes/LikeC4/config/models.py:1:0: C0114: Missing module docstring (missing-module-docstring)
 src/OpenStudioLandscapes/LikeC4/config/models.py:18:0: C0115: Missing class docstring (missing-class-docstring)
@@ -33,11 +37,7 @@ src/OpenStudioLandscapes/LikeC4/config/models.py:94:8: W1203: Use lazy % formatt
 src/OpenStudioLandscapes/LikeC4/config/models.py:98:8: W1203: Use lazy % formatting in logging functions (logging-fstring-interpolation)
 src/OpenStudioLandscapes/LikeC4/config/models.py:6:0: C0411: third party import "pydantic.Field" should be placed before first party import "OpenStudioLandscapes.engine.config.models.FeatureBaseModel"  (wrong-import-order)
 src/OpenStudioLandscapes/LikeC4/config/models.py:11:0: C0412: Imports from package OpenStudioLandscapes are not grouped (ungrouped-imports)
-************* Module OpenStudioLandscapes.LikeC4.doc.readme
-src/OpenStudioLandscapes/LikeC4/doc/readme.py:1:0: C0114: Missing module docstring (missing-module-docstring)
-src/OpenStudioLandscapes/LikeC4/doc/readme.py:6:0: C0116: Missing function or method docstring (missing-function-docstring)
-src/OpenStudioLandscapes/LikeC4/doc/readme.py:21:8: C2801: Unnecessarily calls dunder method __str__. Use str built-in function. (unnecessary-dunder-call)
 
 ------------------------------------------------------------------
-Your code has been rated at 8.00/10 (previous run: 6.24/10, +1.76)
+Your code has been rated at 8.00/10 (previous run: 8.17/10, -0.17)
 
